@@ -38,7 +38,7 @@ Each framework guide should include logical subsections for:
 ---
 
 ### 2. Nuxt Guide
-Provide a **comprehensive, step-by-step** integration tutorial for **Nuxt 3**.  
+Provide a **comprehensive, step-by-step** integration tutorial for **Nuxt**.  
 Every subsection should include **code examples**, **file path indications**, and context around what the developer is doing and why.
 
 **Subsections:**
@@ -152,7 +152,7 @@ Provide equivalent detailed guidance for **Next.js**.
 
 ## 🎯 Deliverable
 Your output should be a **ready-to-publish Markdown documentation page**.  
-It should be easy to navigate, accurate for current versions of Storyblok, Nuxt 3, and Next.js, and ready for developer onboarding.
+It should be easy to navigate, accurate for current versions of Storyblok, Nuxt, and Next.js, and ready for developer onboarding.
 
 ---
 

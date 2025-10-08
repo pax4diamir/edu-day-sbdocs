@@ -1,7 +1,7 @@
 # Documentation Update Summary
 
 ## Overview
-This documentation has been completely rewritten to follow the prompt in `vibe.md`, providing comprehensive Storyblok integration guides for both Nuxt 3 and Next.js.
+This documentation has been completely rewritten to follow the prompt in `vibe.md`, providing comprehensive Storyblok integration guides for both Nuxt and Next.js.
 
 ## Structure
 
@@ -76,12 +76,12 @@ Located in `content/2.next/`
 Located in `content/3.nuxt/`
 
 1. **Introduction** (`1.index.md`)
-   - Overview of Nuxt 3 + Storyblok integration
+   - Overview of Nuxt + Storyblok integration
    - Key features of @storyblok/nuxt
    - Prerequisites
 
 2. **Installation** (`2.installation.md`)
-   - Creating a new Nuxt 3 project
+   - Creating a new Nuxt project
    - Installing @storyblok/nuxt module
    - Project structure verification
    - Optional tools (Tailwind CSS, Nuxt Image)
