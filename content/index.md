@@ -12,7 +12,7 @@ orientation: horizontal
 :hero-background
 
 #title
-Storyblok Setup for [Nuxt](/nuxt){.text-primary} and [Next](/next){.text-secondary}.
+Storyblok Setup for [Nuxt](/nuxt){.text-success} and [Next](/next){.text-secondary}.
 
 #description
 Implementation Guide for the Diamir Education Day Storyblok Workshop
@@ -25,18 +25,6 @@ Implementation Guide for the Diamir Education Day Storyblok Workshop
   trailing-icon: i-lucide-arrow-right
   ---
   Get started
-  :::
-
-  :::u-button
-  ---
-  icon: i-simple-icons-github
-  color: neutral
-  variant: outline
-  size: xl
-  to: https://github.com/nuxt-ui-templates/docs
-  target: _blank
-  ---
-  Use this template
   :::
 
 #default
@@ -75,10 +63,7 @@ Implementation Guide for the Diamir Education Day Storyblok Workshop
   :::u-page-c-t-a
   ---
   links:
-    - label: Start building
-      to: '/getting-started'
-      trailingIcon: i-lucide-arrow-right
-    - label: View on GitHub
+    - label: Use this Template
       to: 'https://github.com/nuxt-ui-templates/docs'
       target: _blank
       variant: subtle
