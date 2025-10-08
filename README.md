@@ -1,62 +1,82 @@
-# Nuxt Docs Template
+# Storyblok Docs (Nuxt & Next)
 
-[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
+This repository contains documentation and examples for integrating Storyblok with Nuxt and Next.js, built with Nuxt UI and Nuxt Content.
 
-Use this template to build your own documentation with [Nuxt UI](https://ui.nuxt.com) quickly.
+The docs are authored as Markdown under the `content/` directory and served by the app in `app/`.
 
-- [Live demo](https://docs-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/docs/getting-started/installation)
+## What you'll find here
 
-<a href="https://docs-template.nuxt.dev/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ui.nuxt.com/assets/templates/nuxt/docs-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://ui.nuxt.com/assets/templates/nuxt/docs-light.png">
-    <img alt="Nuxt Docs Template" src="https://ui.nuxt.com/assets/templates/nuxt/docs-light.png">
-  </picture>
-</a>
+- A Getting Started guide that walks through Storyblok basics and local setup (`content/1.getting-started/`).
+- A Next.js guide with installation, setup, implementation and deployment sections (`content/2.next/`).
+- A Nuxt guide with installation, setup, implementation and deployment sections (`content/3.nuxt/`).
+- Example Storyblok components and helper patterns used in the guides.
 
-## Quick Start
+For a high-level index of the documentation, see `DOCUMENTATION_SUMMARY.md`.
 
-```bash [Terminal]
-npm create nuxt@latest -- -t github:nuxt-ui-templates/docs
-```
+## Quick start (local)
 
-## Deploy your own
+Install dependencies and run the dev server:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=docs&repository-url=https%3A%2F%2Fgithub.com%2Fnuxt-ui-templates%2Fdocs&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fdocs-dark.png&demo-url=https%3A%2F%2Fdocs-template.nuxt.dev%2F&demo-title=Nuxt%20Docs%20Template&demo-description=A%20documentation%20template%20powered%20by%20Nuxt%20Content.)
-
-## Setup
-
-Make sure to install the dependencies:
-
-```bash
+```zsh
 pnpm install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
 pnpm dev
 ```
 
-## Production
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the docs.
 
-Build the application for production:
+To build and preview a production bundle locally:
 
-```bash
+```zsh
 pnpm build
-```
-
-Locally preview production build:
-
-```bash
 pnpm preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Project structure (important paths)
 
-## Renovate integration
+- `app/` — Nuxt app code, layouts, pages and UI components (header/footer).
+- `content/` — Documentation content written in Markdown. Main sections are:
+  - `content/1.getting-started/`
+  - `content/2.next/`
+  - `content/3.nuxt/`
+- `server/routes/raw/[...slug].md.get.ts` — server route used by the docs template.
+- `DOCUMENTATION_SUMMARY.md` — human-readable overview of the docs and structure.
 
-Install [Renovate GitHub app](https://github.com/apps/renovate/installations/select_target) on your repository and you are good to go.
+## Navigation (site)
+
+The docs site exposes the main sections under these paths:
+
+- /getting-started — Basics and prerequisites
+- /next — Next.js + Storyblok guide
+- /nuxt — Nuxt + Storyblok guide
+
+These routes are generated from the Markdown files in `content/`.
+
+## Contributing
+
+If you want to improve the docs:
+
+1. Edit or add Markdown files under `content/`.
+2. Run the dev server locally (`pnpm dev`) and verify the content renders correctly.
+3. Open a PR with a short summary of changes.
+
+Guidelines:
+
+- Use clear headings and short code examples.
+- Prefer TypeScript examples where applicable.
+- Keep platform-specific notes in the respective section (`/next` or `/nuxt`).
+
+## Notes for maintainers
+
+- The documentation follows parity between Next.js and Nuxt sections — when adding examples, consider adding both framework variants if applicable.
+- See `DOCUMENTATION_SUMMARY.md` for the current content map and planned next steps.
+
+## License
+
+The repository does not include a license file. If you plan to publish or share this repository, add a `LICENSE` file.
+
+---
+
+If you'd like, I can also:
+
+- Add a short README badge and screenshot for the docs site.
+- Create a CONTRIBUTING.md with contributor guidelines and a PR checklist.
